@@ -1,0 +1,15 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# PyTorch large model weights (GitHub has 100MB limit)
+model/
+
+# Local configuration/OS files
+.DS_Store
+Thumbs.db
