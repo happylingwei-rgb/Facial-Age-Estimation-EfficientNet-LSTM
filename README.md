@@ -4,7 +4,11 @@ Repository for the journal paper:
 **"Facial Age Estimation Using a Hybrid EfficientNet-LSTM Network with Texture-Aware Feature Fusion"**
 
 ### Authors
-Young-Long Chen <sup>a, b</sup>, Hsin-I Huang <sup>a</sup>, Yen-Su Pan <sup>a</sup>, Zi-En Chen <sup>a</sup>, Ling-Wei Lin <sup>b,*</sup>
+Young-Long Chen <sup>a, b</sup>, Hsin-I Huang <sup>a</sup>, Yen-Su Pan <sup>a</sup>, Po-An Chen <sup>a</sup>, Ling-Wei Lin <sup>b,*</sup>
+
+<sup>a</sup> *Department of Computer Science and Information Engineering, National Taichung University of Science and Technology, No. 129, Sec. 3, Sanmin Rd., North Dist., Taichung 404, Taiwan*  
+<sup>b</sup> *College of Information and Distribution Science, National Taichung University of Science and Technology, No. 129, Sec. 3, Sanmin Rd., North Dist., Taichung 404, Taiwan*  
+<sup>*</sup> *Corresponding Author*
 
 ---
 
